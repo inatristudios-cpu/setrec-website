@@ -18,9 +18,9 @@ Android download. Plain static HTML/CSS/JS, served by GitHub Pages. No build ste
 - Privacy policy: `privacy/index.html`.
 - Preview: `python3 -m http.server 4174` and open http://127.0.0.1:4174
 
-## Custom domain (later)
+## Custom domain
 
-Add a `CNAME` file with the subdomain (e.g. `setrec.djgearlk.com`), point a DNS CNAME record at
-`inatristudios-cpu.github.io`, then set the domain in the repo's Pages settings.
+Served at https://setrec.djgearlk.com (the `CNAME` file). DNS for djgearlk.com is at Hostinger:
+a `CNAME` record `setrec` → `inatristudios-cpu.github.io`.
 
 © 2026 DJ GEAR LK. All rights reserved.
